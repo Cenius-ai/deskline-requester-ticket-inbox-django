@@ -91,7 +91,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-The repository contains 82 files of Django source, organised under `deskline/`, `static/`, `templates/`, `tickets/`. The setup script (`install.sh`) installs runtime dependencies and loads a starter dataset so the app is immediately usable. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
+The repository contains 70 files of Django source, organised under `deskline/`, `static/`, `templates/`, `tickets/`. The setup script (`install.sh`) installs runtime dependencies and loads a starter dataset so the app is immediately usable. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
